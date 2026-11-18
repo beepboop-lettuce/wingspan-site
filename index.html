@@ -1,0 +1,587 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="assets/mark-deepink.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="canonical" href="https://wingspanopportunity.org/">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Wingspan Opportunity Foundation">
+<meta property="og:title" content="Wingspan Opportunity Foundation">
+<meta property="og:description" content="Need-based scholarships for Montessori education, from infancy through high school, for Texas children whose families face financial barriers.">
+<meta property="og:url" content="https://wingspanopportunity.org/">
+<meta property="og:image" content="https://wingspanopportunity.org/assets/social-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FAF7F0">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Wingspan Opportunity Foundation Inc.","alternateName":"Wingspan Opportunity Foundation","url":"https://wingspanopportunity.org/","logo":"https://wingspanopportunity.org/assets/favicon-512.png","email":"hello@wingspanopportunity.org","slogan":"Expanding access. Extending opportunity.","areaServed":{"@type":"State","name":"Texas"},"address":{"@type":"PostalAddress","addressLocality":"Austin","addressRegion":"TX","addressCountry":"US"}}</script>
+<title>Wingspan Opportunity Foundation</title>
+<meta name="description" content="Wingspan Opportunity Foundation Inc. awards need-based scholarships for Montessori education, from infancy through high school, for children in Texas whose families face financial barriers.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap">
+<style>
+/* Layout: editorial single page on Warm Cream; Sage/Mist panels; Forest actions; Clay only as a hairline accent. Single light theme by brand choice. */
+:root {
+  --cream: #FAF7F0;
+  --ink: #22312F;
+  --forest: #244B42;
+  --sage: #A8BCAE;
+  --mist: #E9EEE8;
+  --clay: #B76B36;
+  --muted: #4F5E5A;
+  --line: #D9DED6;
+  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-body: "Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif;
+  --step-0: 1.0625rem;
+  --step-1: 1.25rem;
+  --step-2: 1.6rem;
+  --step-3: clamp(1.9rem, 4.2vw, 2.8rem);
+  --step-4: clamp(2.3rem, 6vw, 4rem);
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { margin: 0; background: var(--cream); color: var(--ink); font-family: var(--font-body); font-size: var(--step-0); line-height: 1.65; }
+.wrap { max-width: 1100px; margin-inline: auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+h1, h2, h3 { font-family: var(--font-display); font-weight: 600; line-height: 1.12; text-wrap: balance; margin: 0; color: var(--ink); }
+h2 { font-size: var(--step-3); }
+h3 { font-size: var(--step-1); }
+p { margin: 0; max-width: 64ch; }
+a { color: var(--forest); text-underline-offset: 3px; }
+a:focus-visible, .btn:focus-visible, summary:focus-visible { outline: 3px solid var(--clay); outline-offset: 3px; border-radius: 4px; }
+.eyebrow { font-size: 0.8rem; letter-spacing: 0.13em; text-transform: uppercase; color: var(--forest); font-weight: 700; }
+.skip { position: absolute; left: -999px; top: 8px; background: var(--ink); color: var(--cream); padding: 8px 12px; z-index: 20; }
+.skip:focus { left: 16px; }
+
+/* Header */
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--cream); }
+header.site { position: relative; z-index: 5; background: var(--cream); border-bottom: 1px solid var(--line); }
+header.site .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px 24px; padding-block: 0; flex-wrap: wrap; }
+.head-right { display: flex; flex-direction: column; align-items: flex-end; gap: 12px; min-width: 0; }
+@media (max-width: 760px) { .head-right { align-items: flex-start; padding-bottom: 12px; } }
+
+/* Approved logo files. Each canvas has built-in padding; negative margins trim it to the artwork,
+   then padding adds clear space of exactly half the wing height on every side.
+   Rising Wing horizontal: canvas 1780x800, artwork x 25.3-1733.8, y 54.1-690.2, wing height 636.1.
+   Engraved Wing mark: canvas 1080x650, artwork x 58.1-1019.8, y 35.2-581.8, wing height 546.6. */
+.logo-rw { --w: 240px; --u: calc(var(--w) / 1708.45); display: block; flex: none; padding: calc(318.03 * var(--u)); line-height: 0; }
+.logo-rw img { display: block; width: calc(1780 * var(--u)); height: auto; margin: calc(-54.13 * var(--u)) calc(-46.24 * var(--u)) calc(-109.81 * var(--u)) calc(-25.31 * var(--u)); }
+@media (max-width: 760px) { .logo-rw { --w: 220px; } }
+.logo-ew { --w: 96px; --u: calc(var(--w) / 961.67); display: block; flex: none; padding: calc(273.3 * var(--u)); line-height: 0; }
+.logo-ew img { display: block; width: calc(1080 * var(--u)); height: auto; margin: calc(-35.23 * var(--u)) calc(-60.21 * var(--u)) calc(-68.18 * var(--u)) calc(-58.12 * var(--u)); }
+.brand { display: block; text-decoration: none; }
+.title-mark { display: flex; align-items: center; justify-content: space-between; gap: 0; }
+.title-mark h2 { flex: 1 1 auto; min-width: 0; }
+@media (max-width: 760px) { .title-mark .logo-ew { --w: 72px; } }
+.callout .logo-ew { --w: 110px; }
+nav.main { display: flex; gap: 6px 18px; flex-wrap: wrap; }
+nav.main a { color: var(--ink); text-decoration: none; font-size: 0.95rem; padding-block: 4px; border-bottom: 2px solid transparent; }
+nav.main a:hover { border-bottom-color: var(--sage); }
+
+/* Buttons */
+.ctas { display: flex; gap: 12px; flex-wrap: wrap; }
+.btn { display: inline-block; padding: 12px 22px; border-radius: 6px; text-decoration: none; font-weight: 700; font-size: 1rem; border: 2px solid var(--forest); line-height: 1.3; }
+.btn.primary { background: var(--forest); color: var(--cream); }
+.btn.primary:hover { background: var(--ink); border-color: var(--ink); }
+.btn.secondary { background: transparent; color: var(--forest); }
+.btn.secondary:hover { background: var(--mist); }
+
+/* Hero */
+.hero .wrap { padding-block: clamp(44px, 8vw, 96px) clamp(40px, 6vw, 72px); display: grid; grid-template-columns: 1.35fr 1fr; gap: clamp(24px, 5vw, 64px); align-items: center; }
+.hero .copy { display: grid; gap: 22px; min-width: 0; }
+.hero h1 { font-size: var(--step-4); max-width: 15ch; }
+.hero .lede { font-size: var(--step-1); color: var(--muted); max-width: 52ch; }
+.hero .art { color: var(--ink); position: relative; min-width: 0; }
+.hero .art img { width: 100%; height: auto; max-width: 380px; display: block; margin-inline: auto; }
+@media (max-width: 760px) { .hero .wrap { grid-template-columns: 1fr; } .hero .art { order: -1; } .hero .art img { max-width: 110px; margin-inline: 0; } }
+
+.tag { font-family: var(--font-display); font-style: normal; font-size: var(--step-1); color: var(--forest); }
+
+/* Continuum strip */
+.continuum { background: var(--forest); color: var(--cream); }
+.continuum .wrap { padding-block: 28px; display: grid; grid-template-columns: auto repeat(4, minmax(0, 1fr)); gap: 16px 28px; align-items: center; }
+.continuum .label { font-family: var(--font-display); font-size: 1.15rem; max-width: 16ch; line-height: 1.2; }
+.stage { border-left: 1px solid color-mix(in srgb, var(--cream) 30%, transparent); padding-left: 16px; min-width: 0; }
+.stage b { display: block; font-weight: 700; }
+.stage small { font-size: 0.9rem; opacity: 0.85; }
+@media (max-width: 820px) { .continuum .wrap { grid-template-columns: repeat(2, minmax(0, 1fr)); } .continuum .label { grid-column: 1 / -1; max-width: none; } }
+
+/* Sections */
+section.block .wrap { padding-block: clamp(56px, 8vw, 96px); display: grid; gap: 36px; }
+section.mist { background: var(--mist); }
+.head { display: grid; gap: 14px; max-width: 70ch; }
+.head p { color: var(--muted); font-size: 1.1rem; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(24px, 5vw, 64px); align-items: start; }
+.two > * { min-width: 0; }
+@media (max-width: 760px) { .two { grid-template-columns: 1fr; } }
+.stack { display: grid; gap: 14px; align-content: start; }
+
+ol.steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px; counter-reset: s; }
+@media (max-width: 900px) { ol.steps { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) { ol.steps { grid-template-columns: 1fr; } }
+ol.steps li { counter-increment: s; display: grid; gap: 8px; align-content: start; border-top: 2px solid var(--ink); padding-top: 14px; }
+ol.steps li::before { content: "Step " counter(s); font-size: 0.78rem; letter-spacing: 0.13em; text-transform: uppercase; font-weight: 700; color: var(--forest); }
+ol.steps p { color: var(--muted); font-size: 1rem; }
+
+.panel { background: var(--cream); border: 1px solid var(--line); border-radius: 8px; padding: clamp(20px, 3vw, 28px); display: grid; gap: 14px; }
+section.mist .panel { background: var(--cream); }
+.range { display: grid; gap: 8px; }
+.bar { position: relative; height: 12px; border-radius: 6px; background: var(--mist); border: 1px solid var(--sage); }
+.bar::after { content: ""; position: absolute; top: -1px; bottom: -1px; left: 10%; width: 70%; border-radius: 6px; background: var(--forest); }
+.ticks { position: relative; height: 1.2em; font-size: 0.82rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.ticks span { position: absolute; transform: translateX(-50%); }
+.ticks span:first-child { transform: none; }
+.ticks span:last-child { transform: translateX(-100%); }
+
+ul.plain { margin: 0; padding-left: 1.15em; display: grid; gap: 8px; }
+ul.plain li::marker { color: var(--clay); }
+.note { border-left: 3px solid var(--sage); padding: 2px 0 2px 16px; color: var(--muted); font-size: 0.98rem; }
+
+.values { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0 24px; }
+@media (max-width: 1000px) { .values { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .values { grid-template-columns: 1fr; } }
+.value { padding-block: 18px; border-top: 1px solid var(--sage); display: grid; gap: 6px; align-content: start; }
+.value p { color: var(--muted); font-size: 0.98rem; }
+
+.people { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; }
+.person { border-top: 2px solid var(--ink); padding-top: 12px; display: grid; gap: 2px; }
+.person b { font-family: var(--font-display); font-weight: 600; font-size: 1.15rem; }
+.person span { color: var(--muted); font-size: 0.95rem; }
+
+.callout { background: var(--ink); color: var(--cream); border-radius: 8px; padding: clamp(24px, 4vw, 40px); display: grid; grid-template-columns: auto 1fr auto; gap: 20px 32px; align-items: center; }
+.callout h3 { color: var(--cream); font-size: var(--step-2); }
+.callout p { color: color-mix(in srgb, var(--cream) 85%, transparent); margin-top: 8px; }
+.callout .btn { background: var(--cream); color: var(--ink); border-color: var(--cream); }
+.callout .btn:hover { background: var(--mist); }
+@media (max-width: 680px) { .callout { grid-template-columns: 1fr; } .callout .btn, .callout .logo-ew { justify-self: start; } .callout .logo-ew { --w: 80px; } }
+
+details { border-top: 1px solid var(--sage); padding-block: 14px; }
+details:last-of-type { border-bottom: 1px solid var(--sage); }
+summary { cursor: pointer; font-family: var(--font-display); font-weight: 600; font-size: 1.12rem; list-style: none; display: flex; justify-content: space-between; gap: 16px; }
+summary::-webkit-details-marker { display: none; }
+summary::after { content: "+"; color: var(--forest); font-family: var(--font-body); font-weight: 700; }
+details[open] summary::after { content: "\2212"; }
+details p { margin-top: 10px; color: var(--muted); }
+
+.email { font-family: var(--font-display); font-size: var(--step-2); word-break: break-word; user-select: all; color: var(--forest); }
+
+footer.site { background: var(--ink); color: var(--cream); }
+footer.site .wrap { padding-block: 40px 48px; display: grid; gap: 18px; font-size: 0.92rem; }
+footer.site p { color: color-mix(in srgb, var(--cream) 82%, transparent); max-width: 80ch; }
+footer.site .tag { color: var(--sage); }
+/* Forms */
+form.signup { gap: 18px; }
+form.signup .muted { color: var(--muted); }
+.grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 20px; }
+@media (max-width: 620px) { .grid { grid-template-columns: 1fr; } }
+.field { display: grid; gap: 6px; min-width: 0; border: 0; margin: 0; padding: 0; }
+.field label, legend { font-weight: 700; font-size: 0.95rem; }
+legend { padding: 0; margin-bottom: 6px; }
+.opt { font-weight: 400; color: var(--muted); }
+input:not([type="checkbox"]), select, textarea { font: inherit; font-size: 1rem; color: var(--ink); background: #fff; border: 1.5px solid #9AA8A1; border-radius: 6px; padding: 10px 12px; width: 100%; min-width: 0; }
+input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px solid var(--clay); outline-offset: 1px; border-color: var(--forest); }
+input[type="checkbox"] { width: 18px; height: 18px; accent-color: var(--forest); flex: none; margin-top: 3px; }
+.checks { display: flex; flex-wrap: wrap; gap: 10px 22px; }
+.checks label, .consent { display: flex; gap: 8px; align-items: flex-start; font-weight: 400; font-size: 0.98rem; }
+.consent { color: var(--muted); }
+.field.invalid input, .field.invalid select { border-color: #A3361F; }
+.hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; }
+.status { font-weight: 700; }
+.status.ok { color: var(--forest); }
+.status.err { color: #A3361F; }
+button.btn { cursor: pointer; font-family: inherit; }
+button.btn[disabled] { opacity: 0.6; cursor: wait; }
+/* Brand details */
+.hero { position: relative; overflow: hidden; }
+.hero .wrap { position: relative; z-index: 1; }
+.head-actions { display: flex; gap: 8px; }
+.btn.small { padding: 8px 14px; font-size: 0.9rem; }
+@media (max-width: 1080px) { .head-actions { display: none; } }
+.eyebrow.light { color: var(--sage); }
+.continuum .wrap { display: grid; gap: 32px; padding-block: clamp(48px, 7vw, 80px); grid-template-columns: 1fr; }
+.continuum h2 { color: var(--cream); }
+/* Clay feather lines: same drawing as the sage lines, in the donor callout's bottom-right corner. */
+.callout { position: relative; overflow: hidden; }
+.callout > :not(.callout-lines) { position: relative; z-index: 1; }
+.callout-lines { position: absolute; right: 0; bottom: 0; width: clamp(200px, 34vw, 420px); height: auto; aspect-ratio: 3 / 2; color: var(--clay); opacity: 0.9; pointer-events: none; }
+/* Sage feather lines sit in the green band's bottom-right corner, keep their proportions, and scale with the viewport. */
+.continuum { position: relative; overflow: hidden; }
+.continuum .wrap { position: relative; z-index: 1; }
+.band-lines { position: absolute; right: 0; bottom: 0; width: clamp(240px, 42vw, 600px); height: auto; aspect-ratio: 3 / 2; color: var(--sage); opacity: 0.3; pointer-events: none; }
+.continuum .head p { color: color-mix(in srgb, var(--cream) 85%, transparent); }
+.stages { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; }
+@media (max-width: 900px) { .stages { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .stages { grid-template-columns: 1fr; } }
+.stage { display: grid; gap: 6px; align-content: start; }
+.stage b { font-family: var(--font-display); font-weight: 600; font-size: 1.2rem; }
+.stage p { color: color-mix(in srgb, var(--cream) 85%, transparent); font-size: 0.98rem; }
+ol.milestones { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 20px; }
+@media (max-width: 980px) { ol.milestones { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) { ol.milestones { grid-template-columns: 1fr; } }
+ol.milestones li { border-top: 4px solid var(--line); padding-top: 14px; display: grid; gap: 6px; align-content: start; }
+ol.milestones li.done { border-top-color: var(--forest); }
+ol.milestones li.now { border-top-color: var(--clay); }
+ol.milestones h3 { font-size: 1.1rem; }
+ol.milestones p { color: var(--muted); font-size: 0.95rem; }
+.state { font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 700; color: var(--muted); }
+li.done .state { color: var(--forest); }
+section.mist details summary::after { color: var(--forest); }
+.foot-top { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 28px; padding-bottom: 24px; border-bottom: 1px solid color-mix(in srgb, var(--cream) 20%, transparent); }
+@media (max-width: 760px) { .foot-top { grid-template-columns: 1fr; } }
+.foot-nav { display: grid; gap: 6px; align-content: start; }
+.foot-nav a, footer.site a { color: var(--cream); }
+.foot-legal { display: grid; gap: 8px; font-size: 0.85rem; }
+footer.site strong { color: var(--cream); }
+</style>
+</head>
+<body>
+
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand logo-rw" href="#home" aria-label="Wingspan Opportunity Foundation, home">
+      <img src="assets/RisingWing_Horizontal_DeepInk.svg" alt="" width="1780" height="800">
+    </a>
+    <div class="head-right">
+    <nav class="main" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#families">Families</a>
+      <a href="#schools">Schools</a>
+      <a href="#donors">Donors and Funders</a>
+      <a href="#faq">FAQs</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="head-actions">
+      <a class="btn small primary" href="#family-form">Scholarship interest list</a>
+      <a class="btn small secondary" href="#donor-form">Support us</a>
+    </div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="home">
+    <div class="wrap">
+      <div class="copy">
+        <p class="eyebrow">Need-based Montessori scholarships in Texas</p>
+        <h1>A Montessori education should be within reach.</h1>
+        <p class="lede">We help Texas families overcome financial barriers to authentic Montessori education, from infancy through high school.</p>
+        <div class="ctas">
+          <a class="btn primary" href="#families">Explore scholarships</a>
+          <a class="btn secondary" href="#donors">Support access</a>
+        </div>
+        <p class="tag">Expanding access. Extending opportunity.</p>
+      </div>
+      <div class="art"><img src="assets/RisingWing_Mark_DeepInk.svg" alt="" width="1200" height="1050"></div>
+    </div>
+  </section>
+
+  <section class="continuum" id="montessori" aria-labelledby="mont-h">
+    <svg class="band-lines" viewBox="0 0 600 400" preserveAspectRatio="xMaxYMax meet" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.4"><path d="M0 380 C 160 300, 330 220, 600 40"/><path d="M0 392 C 180 330, 360 270, 600 120"/><path d="M0 400 C 200 360, 390 320, 600 200"/><path d="M40 400 C 230 380, 420 360, 600 280"/></g></svg>
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow light">Why authentic Montessori</p>
+        <h2 id="mont-h">One continuum, from the first years through adolescence</h2>
+        <p>Montessori education follows the child through distinct stages of development. Each stage has its own prepared environment and its own kind of purposeful work.</p>
+      </div>
+      <div class="stages">
+        <div class="stage"><b>Infant and toddler</b><small>Birth to age 3</small><p>Freedom of movement, rich language, and first steps toward independence in daily care.</p></div>
+        <div class="stage"><b>Primary</b><small>Ages 3 to 6</small><p>Practical life, sensorial materials, and hands-on foundations for reading, writing, and math.</p></div>
+        <div class="stage"><b>Elementary</b><small>Ages 6 to 12</small><p>Big questions, research, and collaboration across science, history, language, and mathematics.</p></div>
+        <div class="stage"><b>Adolescent</b><small>Ages 12 to 18</small><p>Real work in the community, self-governance, and responsibility for meaningful projects.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="about">
+    <div class="wrap">
+      <div class="two">
+        <div class="stack">
+          <p class="eyebrow">About us</p>
+          <div class="title-mark">
+            <h2>Montessori education, open to every child</h2>
+            <span class="logo-ew" aria-hidden="true"><img src="assets/EngravedWing_Mark_DeepInk.svg" alt="" width="1080" height="650"></span>
+          </div>
+        </div>
+        <div class="stack">
+          <p>Wingspan Opportunity Foundation Inc. expands access to Montessori education, from infancy through high school, for children in Texas whose families face financial barriers.</p>
+          <p>Our vision is Montessori education open to every child, not only those who can afford it, so that a generation of deeply educated, emotionally intelligent, and responsible young people can build a more humane and connected world.</p>
+        </div>
+      </div>
+      <div class="stack">
+        <h3>Our values</h3>
+        <div class="values">
+          <div class="value"><h3>Every Child Seen</h3><p>We see each child for exactly who they are, whether gifted, struggling, or in between, and we believe in the potential already within them.</p></div>
+          <div class="value"><h3>Integrity</h3><p>We act with honesty, fairness, and transparency in every decision and with every dollar entrusted to us.</p></div>
+          <div class="value"><h3>Responsibility</h3><p>We trust children with real responsibility, and we hold ourselves to the same standard in how we serve families, schools, and donors.</p></div>
+          <div class="value"><h3>Connection</h3><p>We build relationships grounded in care and emotional intelligence among children, families, educators, and communities, because learning happens in relationship.</p></div>
+          <div class="value"><h3>Depth</h3><p>We invest only in authentic, high-quality Montessori education, because access to a watered-down version is not the life-changing experience we are working toward.</p></div>
+        </div>
+      </div>
+      <div class="stack">
+        <h3>Board of Directors</h3>
+        <div class="people">
+          <div class="person"><b>Shavonda Lawson</b><span>Co-Founder, President, and Founding Director</span></div>
+          <div class="person"><b>Erica Harris</b><span>Co-Founder, Executive Director, and Founding Director</span></div>
+          <div class="person"><b>Frank Cuthbertson</b><span>Director</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block mist" id="families">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">For families</p>
+        <h2>How scholarships work</h2>
+        <p>You should not have to choose between the education you believe in and what your family can afford. Applications are not open yet. Join the interest list and we will contact you when our first cycle opens.</p>
+        <div class="ctas"><a class="btn primary" href="#family-form">Join the family interest list</a></div>
+      </div>
+      <ol class="steps">
+        <li><h3>Apply</h3><p>Complete one application. Your family's financial need is scored with an objective tool before you choose a school.</p></li>
+        <li><h3>Receive an award</h3><p>Awards cover 10% to 80% of tuition, based on need. Greatest need is funded first, and eligible families who are not yet funded go on a waitlist.</p></li>
+        <li><h3>Choose your school</h3><p>Use your award at any eligible Montessori school in Texas. The award follows your child.</p></li>
+        <li><h3>We pay the school</h3><p>Payments go directly to the school, one school year at a time. Families reapply each year.</p></li>
+      </ol>
+      <div class="two">
+        <div class="panel">
+          <h3>Award range</h3>
+          <div class="range">
+            <div class="bar" role="img" aria-label="Awards cover 10 to 80 percent of tuition"></div>
+            <div class="ticks" aria-hidden="true"><span style="left:0">0%</span><span style="left:10%">10%</span><span style="left:80%">80%</span><span style="left:100%">100%</span></div>
+          </div>
+          <p class="note">Every application is reviewed by the same standard. No school's families receive priority. You may appeal a decision once, within 30 days.</p>
+        </div>
+        <div class="stack">
+          <h3>Is Montessori right for my child?</h3>
+          <p>Montessori classrooms are prepared environments where children choose purposeful work, learn with hands-on materials, and build independence, responsibility, and concentration at their own pace. Visiting a classroom is the best way to see whether it fits your child.</p>
+        </div>
+      </div>
+      <form class="panel signup" id="family-form" data-endpoint="" novalidate>
+        <div class="stack">
+          <h3>Family interest list</h3>
+          <p class="muted">We will email you when applications open. Please do not send financial details yet.</p>
+        </div>
+        <div class="grid">
+          <div class="field"><label for="fam-name">Parent or guardian name</label><input id="fam-name" name="name" autocomplete="name" required></div>
+          <div class="field"><label for="fam-email">Email</label><input id="fam-email" name="email" type="email" autocomplete="email" required></div>
+          <div class="field"><label for="fam-phone">Phone <span class="opt">(optional)</span></label><input id="fam-phone" name="phone" type="tel" autocomplete="tel"></div>
+          <div class="field"><label for="fam-zip">ZIP code</label><input id="fam-zip" name="zip" inputmode="numeric" autocomplete="postal-code" pattern="[0-9]{5}" required></div>
+        </div>
+        <fieldset class="field">
+          <legend>Ages of children who may apply</legend>
+          <div class="checks">
+            <label><input type="checkbox" name="ages" value="Birth to 3"> Birth to 3</label>
+            <label><input type="checkbox" name="ages" value="3 to 6"> 3 to 6</label>
+            <label><input type="checkbox" name="ages" value="6 to 12"> 6 to 12</label>
+            <label><input type="checkbox" name="ages" value="12 to 18"> 12 to 18</label>
+          </div>
+        </fieldset>
+        <div class="grid">
+          <div class="field"><label for="fam-lang">Preferred language</label><select id="fam-lang" name="language"><option>English</option><option>Spanish</option><option>Other</option></select></div>
+          <div class="field"><label for="fam-heard">How did you hear about us? <span class="opt">(optional)</span></label><input id="fam-heard" name="heard"></div>
+        </div>
+        <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <input type="hidden" name="_subject" value="New family interest list sign-up">
+        <label class="consent"><input type="checkbox" name="consent" value="yes" required> I agree that Wingspan Opportunity Foundation Inc. may contact me about scholarships. We never sell or share your information.</label>
+        <div class="actions"><button class="btn primary" type="submit">Join the interest list</button><p class="status" role="status" aria-live="polite"></p></div>
+      </form>
+    </div>
+  </section>
+
+  <section class="block" id="schools">
+    <div class="wrap">
+      <div class="two">
+        <div class="stack">
+          <p class="eyebrow">For Montessori schools</p>
+          <h2>Eligible schools</h2>
+          <p>Families may use their award at any school that meets our standards. If your school would like to accept Wingspan scholarships, please contact us.</p>
+        </div>
+        <div class="panel">
+          <p>A school is eligible when it is in good standing with Texas child care or school licensing and holds one of the following:</p>
+          <ul class="plain">
+            <li>Accreditation recognized by TEPSAC, such as Cognia</li>
+            <li>AMI recognition or AMS accreditation</li>
+            <li>For infant through pre-K programs, NAEYC accreditation or a Texas Rising Star 3 or 4 star rating</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block mist" id="donors">
+    <div class="wrap">
+      <div class="two">
+        <div class="stack">
+          <p class="eyebrow">For donors and funders</p>
+          <h2>Help widen the door</h2>
+          <p>Your support helps widen access to an education rooted in responsibility, independence, and connection.</p>
+        </div>
+        <div class="stack">
+          <h3>How we steward every gift</h3>
+          <ul class="plain">
+            <li>Gifts are pooled and awarded by greatest need. We do not accept gifts designated for a specific child, family, or school.</li>
+            <li>Scholarship payments go directly to schools, never to families.</li>
+            <li>Payments above $2,500 require two approvals, and directors with a conflict of interest are recused.</li>
+            <li>We will report scholarships awarded and dollars distributed once our first cycle is complete.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="callout">
+        <svg class="callout-lines" viewBox="0 0 600 400" preserveAspectRatio="xMaxYMax meet" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6"><path d="M0 380 C 160 300, 330 220, 600 40"/><path d="M0 392 C 180 330, 360 270, 600 120"/><path d="M0 400 C 200 360, 390 320, 600 200"/><path d="M40 400 C 230 380, 420 360, 600 280"/></g></svg>
+        <span class="logo-ew" aria-hidden="true"><img src="assets/EngravedWing_Mark_CreamReversed.svg" alt="" width="1080" height="650"></span>
+        <div>
+          <h3>Join our founding donors</h3>
+          <p>Online giving opens soon. Tell us how you would like to help, and we will follow up personally.</p>
+        </div>
+        <a class="btn" href="#donor-form">Sign up below</a>
+      </div>
+      <form class="panel signup" id="donor-form" data-endpoint="" novalidate>
+        <h3>Founding donor and partner list</h3>
+        <div class="grid">
+          <div class="field"><label for="don-name">Name</label><input id="don-name" name="name" autocomplete="name" required></div>
+          <div class="field"><label for="don-email">Email</label><input id="don-email" name="email" type="email" autocomplete="email" required></div>
+          <div class="field"><label for="don-org">Organization or employer <span class="opt">(optional)</span></label><input id="don-org" name="organization" autocomplete="organization"></div>
+          <div class="field"><label for="don-phone">Phone <span class="opt">(optional)</span></label><input id="don-phone" name="phone" type="tel" autocomplete="tel"></div>
+        </div>
+        <fieldset class="field">
+          <legend>I am interested in</legend>
+          <div class="checks">
+            <label><input type="checkbox" name="interest" value="Individual gift"> An individual gift</label>
+            <label><input type="checkbox" name="interest" value="Employer partnership"> An employer partnership</label>
+            <label><input type="checkbox" name="interest" value="Grant"> A foundation or grant partnership</label>
+            <label><input type="checkbox" name="interest" value="Named scholarship"> A named scholarship</label>
+            <label><input type="checkbox" name="interest" value="Volunteering"> Volunteering or advising</label>
+          </div>
+        </fieldset>
+        <div class="field"><label for="don-msg">Anything else you would like us to know? <span class="opt">(optional)</span></label><textarea id="don-msg" name="message" rows="3"></textarea></div>
+        <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <input type="hidden" name="_subject" value="New founding donor sign-up">
+        <div class="actions"><button class="btn primary" type="submit">Join the donor list</button><p class="status" role="status" aria-live="polite"></p></div>
+      </form>
+      <p class="note">Wingspan Opportunity Foundation Inc. is a Texas nonprofit corporation. We are preparing our application to the IRS for recognition as a 501(c)(3) public charity.</p>
+    </div>
+  </section>
+
+  <section class="block" id="accountability">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">Accountability</p>
+        <h2>Where we are</h2>
+        <p>We are a new foundation, so we report progress honestly. We will publish scholarships awarded, dollars distributed, and partner schools only after they are real and verified.</p>
+      </div>
+      <ol class="milestones">
+        <li class="done"><span class="state">Complete</span><h3>Incorporated in Texas</h3><p>Formed as a Texas nonprofit corporation in October 2026.</p></li>
+        <li class="done"><span class="state">Complete</span><h3>Governance adopted</h3><p>Our board adopted bylaws, a conflict of interest policy, and a written scholarship policy.</p></li>
+        <li class="now"><span class="state">In progress</span><h3>Federal tax-exempt status</h3><p>We are preparing our application to the IRS for 501(c)(3) recognition.</p></li>
+        <li><span class="state">Upcoming</span><h3>First scholarship cycle</h3><p>We will announce dates, award tiers, and how to apply.</p></li>
+        <li><span class="state">Upcoming</span><h3>First impact report</h3><p>After our first cycle, we will report awards, dollars, and schools served.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="block mist" id="faq">
+    <div class="wrap">
+      <div class="head"><p class="eyebrow">FAQs</p><h2>Common questions</h2></div>
+      <div>
+        <details><summary>When will applications open?</summary><p>We are setting the dates for our first scholarship cycle now. Join the family interest list to hear first.</p></details>
+        <details><summary>Does my child already need to be enrolled?</summary><p>No. Need is assessed first, and the award follows your child to any eligible Montessori school.</p></details>
+        <details><summary>Who decides the awards?</summary><p>Awards follow our written scholarship policy, which funds the greatest need first. Any director connected to a school is recused from decisions involving that school.</p></details>
+        <details><summary>Are donations tax-deductible?</summary><p>Wingspan Opportunity Foundation Inc. is a Texas nonprofit corporation. We are preparing our application to the IRS for recognition as a 501(c)(3) public charity. We will update this answer when we receive a determination from the IRS.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="contact">
+    <div class="wrap">
+      <div class="two">
+        <div class="stack"><p class="eyebrow">Contact</p><h2>Get in touch</h2></div>
+        <div class="stack">
+          <p>Families, schools, donors, and partners can reach us at:</p>
+          <p class="email">hello@wingspanopportunity.org</p>
+          <p>Austin, Texas</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="stack">
+        <a class="brand logo-rw" href="#home" aria-label="Wingspan Opportunity Foundation, back to top">
+          <img src="assets/RisingWing_Horizontal_White.svg" alt="" width="1780" height="800">
+        </a>
+        <p class="tag">Expanding access. Extending opportunity.</p>
+      </div>
+      <nav class="foot-nav" aria-label="Footer">
+        <a href="#about">About</a>
+        <a href="#families">Families</a>
+        <a href="#schools">Schools</a>
+        <a href="#donors">Donors and Funders</a>
+        <a href="#accountability">Accountability</a>
+        <a href="#faq">FAQs</a>
+      </nav>
+      <div class="stack">
+        <p><strong>Contact</strong><br>hello@wingspanopportunity.org<br>Austin, Texas</p>
+      </div>
+    </div>
+    <div class="foot-legal">
+      <p>Wingspan Opportunity Foundation Inc. is a Texas nonprofit corporation. We are preparing our application to the IRS for recognition as a 501(c)(3) public charity.</p>
+      <p>We are committed to an accessible website. If anything on this site is hard to use, please email us and we will help.</p>
+      <p>&copy; 2026 Wingspan Opportunity Foundation Inc.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+document.querySelectorAll('form.signup').forEach(function (form) {
+  var status = form.querySelector('.status');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    status.className = 'status'; status.textContent = '';
+    form.querySelectorAll('.field').forEach(function (f) { f.classList.remove('invalid'); });
+    if (form._gotcha && form._gotcha.value) return;
+    var bad = Array.prototype.filter.call(form.querySelectorAll('[required]'), function (el) { return !el.checkValidity(); });
+    if (bad.length) {
+      bad.forEach(function (el) { var f = el.closest('.field'); if (f) f.classList.add('invalid'); });
+      status.className = 'status err';
+      status.textContent = 'Please complete the highlighted fields' + (form.querySelector('[name=consent]') && !form.querySelector('[name=consent]').checked ? ' and check the consent box.' : '.');
+      bad[0].focus();
+      return;
+    }
+    var endpoint = form.getAttribute('data-endpoint');
+    if (!endpoint || endpoint.indexOf('http') !== 0) {
+      status.className = 'status err';
+      status.textContent = 'This form is not connected yet. Please email hello@wingspanopportunity.org.';
+      return;
+    }
+    var btn = form.querySelector('button[type=submit]');
+    btn.disabled = true;
+    fetch(endpoint, { method: 'POST', body: new FormData(form), headers: { 'Accept': 'application/json' } })
+      .then(function (r) {
+        if (!r.ok) throw new Error();
+        form.reset();
+        status.className = 'status ok';
+        status.textContent = 'Thank you. You are on the list, and we will be in touch.';
+      })
+      .catch(function () {
+        status.className = 'status err';
+        status.textContent = 'Something went wrong sending the form. Please try again, or email hello@wingspanopportunity.org.';
+      })
+      .then(function () { btn.disabled = false; });
+  });
+});
+</script>
+</body>
+</html>
