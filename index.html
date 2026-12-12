@@ -298,7 +298,10 @@ footer.site .tag { margin-top: 64px; font-family: var(--font-display); font-weig
 /* Pacing pass: photo placeholders, step sequence, pull line, progress strip. */
 .ph { display: grid; place-items: center; background: #E6D9C3; border: 1px dashed var(--clay); color: var(--muted); font-size: 0.95rem; text-align: center; padding: 24px; }
 .ph span { max-width: 32ch; }
-.photo-band .ph-wide { aspect-ratio: 21 / 8; width: 100%; border-left: 0; border-right: 0; }
+.photo-band { margin: 0; }
+.photo-band img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 70%; background: var(--oak); }
+.side-photo { margin: 40px 0 0; }
+.side-photo img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; background: var(--oak); }
 .ph-32 { aspect-ratio: 3 / 2; margin-top: 40px; }
 .ph-45 { aspect-ratio: 4 / 5; margin-top: 40px; max-width: 420px; }
 ol.steps { list-style: none; margin: clamp(56px, 7vw, 96px) 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px var(--col-gap); counter-reset: none; }
@@ -325,7 +328,7 @@ ol.timeline.strip p { font-size: 0.92rem; }
 @media (max-width: 899px) {
   ol.steps { grid-template-columns: 1fr; }
   ol.timeline.strip { grid-template-columns: 1fr; }
-  .photo-band .ph-wide { aspect-ratio: 3 / 2; }
+  .photo-band img { aspect-ratio: 3 / 2; }
 }
 </style>
 </head>
@@ -387,9 +390,9 @@ ol.timeline.strip p { font-size: 0.92rem; }
     </div>
   </section>
 
-  <div class="photo-band" aria-hidden="true">
-    <div class="ph ph-wide"><span>Photo to come: a parent and child arriving at school, candid, faces optional</span></div>
-  </div>
+  <figure class="photo-band">
+    <img src="assets/images/arrival-1536.webp" srcset="assets/images/arrival-768.webp 768w, assets/images/arrival-1536.webp 1536w" sizes="100vw" width="1536" height="1024" alt="A parent holds a child&rsquo;s hand as they walk toward a school entrance." loading="lazy" decoding="async">
+  </figure>
 
   <section class="families" id="families" aria-labelledby="fam-h">
     <div class="wrap">
@@ -543,7 +546,7 @@ ol.timeline.strip p { font-size: 0.92rem; }
     <div class="wrap g12 hang">
       <div class="side">
         <h2 id="sch-h" class="rule">Can families use a scholarship at your school?</h2>
-        <div class="ph ph-32" aria-hidden="true"><span>Photo to come: an empty prepared classroom, shelves and materials, no children</span></div>
+        <figure class="side-photo"><img src="assets/images/classroom-1536.webp" srcset="assets/images/classroom-768.webp 768w, assets/images/classroom-1536.webp 1536w" sizes="(min-width: 900px) 40vw, 100vw" width="1536" height="1024" alt="A sunlit Montessori classroom with wooden shelves of materials and a pink tower." loading="lazy" decoding="async"></figure>
       </div>
       <div class="main criteria">
         <p class="lede-big">Families choose where to use their award. If your Texas Montessori school would like to participate, review the requirements below and get in touch.</p>
@@ -562,7 +565,7 @@ ol.timeline.strip p { font-size: 0.92rem; }
     <div class="wrap g12 hang">
       <div class="side">
         <h2 id="about-h" class="rule">Why we started Wingspan</h2>
-        <div class="ph ph-45" aria-hidden="true"><span>Photo to come: hands working with a golden bead square and ten bar on a woven rug</span></div>
+        <figure class="side-photo"><img src="assets/images/beads-1536.webp" srcset="assets/images/beads-768.webp 768w, assets/images/beads-1536.webp 1536w" sizes="(min-width: 900px) 40vw, 100vw" width="1536" height="1024" alt="A child&rsquo;s hands beside a gold bead square of one hundred and a bar of ten on a woven rug." loading="lazy" decoding="async"></figure>
       </div>
       <div class="main">
         <p class="lede-big">We care about the teenager who can tell a teacher, &ldquo;Here&rsquo;s how I learn best.&rdquo; We care just as much about the teenager who notices someone eating alone and pulls up a chair.</p>
